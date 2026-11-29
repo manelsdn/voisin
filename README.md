@@ -4,9 +4,8 @@
 
 Voisin d'Or met en relation des jeunes du quartier avec des personnes âgées et leurs proches pour des petits services du quotidien : courses, ménage, bricolage, informatique, jardinage, cuisine, compagnie, sorties, papiers, animaux.
 
-| | |
-| **Application** | [voisin-dor-app.vercel.app](https://voisin-dor-app.vercel.app), pensée pour le téléphone |
-| **Site vitrine** | [voisin-dor-site.vercel.app](https://voisin-dor-site.vercel.app) : présentation, vidéo, fonctionnement, FAQ, contact |
+- **Application** : [voisin-dor-app.vercel.app](https://voisin-dor-app.vercel.app), pensée pour le téléphone
+- **Site vitrine** : [voisin-dor-site.vercel.app](https://voisin-dor-site.vercel.app) : présentation, vidéo, fonctionnement, FAQ, contact
 
 ![Aperçu de l'application sur téléphone](docs/captures/apercu.png)
 
