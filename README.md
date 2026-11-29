@@ -4,7 +4,10 @@
 
 Voisin d'Or met en relation des jeunes du quartier avec des personnes âgées et leurs proches pour des petits services du quotidien : courses, ménage, bricolage, informatique, jardinage, cuisine, compagnie, sorties, papiers, animaux.
 
-**Essayer l'application : [voisin-dor-app.vercel.app](https://voisin-dor-app.vercel.app)** (pensée pour le téléphone)
+| | |
+|---|---|
+| **Application** | [voisin-dor-app.vercel.app](https://voisin-dor-app.vercel.app), pensée pour le téléphone |
+| **Site vitrine** | [voisin-dor-site.vercel.app](https://voisin-dor-site.vercel.app) : présentation, vidéo, fonctionnement, FAQ, contact |
 
 ![Aperçu de l'application sur téléphone](docs/captures/apercu.png)
 
@@ -15,6 +18,7 @@ Voisin d'Or met en relation des jeunes du quartier avec des personnes âgées et
 - [Le besoin](#le-besoin)
 - [Ce que fait l'application](#ce-que-fait-lapplication)
 - [Stack technique](#stack-technique)
+- [API](#api)
 - [Intelligence artificielle](#intelligence-artificielle)
 - [Gestion de projet](#gestion-de-projet)
 - [Organisation du dépôt](#organisation-du-dépôt)
@@ -50,15 +54,41 @@ Un proche peut gérer les demandes à la place de la personne âgée qu'il accom
 |---|---|
 | **React** | Interface de l'application (écrans, formulaires, navigation) |
 | **Supabase** | Base de données (utilisateurs, demandes, besoins, messages), connexion par e-mail et stockage des photos, hébergé à Paris |
-| **Vercel** | Mise en ligne automatique à chaque `git push` sur `main` |
+| **Vercel** | Mise en ligne de l'application, automatique à chaque `git push` sur `main`. Le site vitrine (`landing/`) est aussi hébergé sur Vercel |
 | **Leaflet + OpenStreetMap** | Carte du quartier avec les jeunes ou les besoins autour de soi |
-| **API Adresse (data.gouv.fr)** | Transforme l'adresse en position pour calculer les distances, partout en France |
-| **Open-Meteo** | Météo du jour du service, utile pour une sortie ou du jardinage |
-| **Overpass (OpenStreetMap)** | Commerces et pharmacies proches pour une demande de courses |
 | **Web Speech API** | Dictée vocale : on parle au lieu d'écrire |
 | **Playwright** | Tests automatiques sur un écran de téléphone |
 
-Toutes les API utilisées sont gratuites et ne demandent pas de clé.
+
+## API
+
+### L'API de Voisin d'Or
+
+L'API de l'application est décrite dans [`specs/openapi.yaml`](specs/openapi.yaml) (format OpenAPI 3), avec 21 routes regroupées par thème :
+
+| Thème | Exemples de routes |
+|---|---|
+| Utilisateurs | `POST /auth/lien-connexion`, `GET /users/{id}`, `GET /users/{id}/beneficiaires` |
+| Annonces et services | `GET /services`, `POST /users/{id}/services`, `POST /users/{id}/disponibilites` |
+| Recherche | `GET /jeunes` (par service, distance et date) |
+| Demandes et rendez-vous | `POST /demandes-service`, `PATCH /demandes-service/{id}`, `GET /rendez-vous/{id}` |
+| Messagerie | `GET` et `POST /demandes-service/{id}/messages` |
+| Avis et favoris | `POST /rendez-vous/{id}/avis`, `POST /users/{id}/favoris` |
+| Médias, IA, infos locales | `POST /medias`, `POST /ia/presentation`, `GET /infos-locales`, `GET /geocodage` |
+
+Dans l'application, ces données passent par **Supabase**, qui fournit automatiquement une API REST sur les tables de la base. Le code l'appelle avec la bibliothèque `supabase-js`. Les règles de sécurité de la base (Row Level Security, dans [`supabase/migrations/`](supabase/migrations/)) décident qui peut lire ou modifier quoi. La clé utilisée dans l'application est la clé publique de Supabase, faite pour être visible côté navigateur.
+
+### Les API externes
+
+| API | Rôle | Clé |
+|---|---|---|
+| **API Adresse** (data.gouv.fr) | Transforme l'adresse en position pour calculer les distances, partout en France | Aucune |
+| **Open-Meteo** | Météo du jour du service, affichée sur le détail d'une demande | Aucune |
+| **Overpass** (OpenStreetMap) | Commerces et pharmacies à moins d'1 km, affichés sur le détail d'une demande | Aucune |
+| **Tuiles OpenStreetMap** | Fond de la carte du quartier | Aucune |
+| **Web Speech API** (navigateur) | Reconnaissance de la voix pour la dictée | Aucune |
+
+Un petit **worker Cloudflare** ([`workers/`](workers/)) peut servir d'intermédiaire vers l'API Adresse : c'est la route `GET /geocodage`. Il n'est utilisé que si la variable `REACT_APP_WORKER_URL` est définie. Sinon, l'application appelle directement l'API Adresse.
 
 ## Intelligence artificielle
 
@@ -71,7 +101,7 @@ Toutes les API utilisées sont gratuites et ne demandent pas de clé.
 - **User stories** : [`specs/user-stories.md`](specs/user-stories.md), suivies dans les **issues GitHub**
 - **Maquettes** : réalisées directement en HTML dans [`design/`](design/), pour les tester tout de suite sur un vrai téléphone
 - **Conception** : diagramme UML ([`specs/uml.png`](specs/uml.png)) et description de l'API ([`specs/openapi.yaml`](specs/openapi.yaml))
-- **Site vitrine** : [`landing/`](landing/)
+- **Site vitrine** : [voisin-dor-site.vercel.app](https://voisin-dor-site.vercel.app), code dans [`landing/`](landing/)
 
 ## Organisation du dépôt
 
@@ -82,7 +112,7 @@ Toutes les API utilisées sont gratuites et ne demandent pas de clé.
 | `supabase/` | Schéma de la base (tables, règles de sécurité, photos) |
 | `specs/` | User stories, UML, OpenAPI, données fictives |
 | `design/` | Dossier de conception en HTML : maquettes, charte, Lean Canvas, roadmap |
-| `landing/` | Site vitrine |
+| `landing/` | Site vitrine ([en ligne](https://voisin-dor-site.vercel.app)) |
 | `tests/` | Tests Playwright |
 | `docs/` | Guide technique et captures |
 | `workers/` | Worker Cloudflare (adresse vers position) |
@@ -113,6 +143,8 @@ REACT_APP_BACKEND=supabase
 REACT_APP_SUPABASE_URL=https://<projet>.supabase.co
 REACT_APP_SUPABASE_KEY=<clé publishable>
 ```
+
+Pour passer par le worker Cloudflare, ajouter aussi `REACT_APP_WORKER_URL=<adresse du worker>`.
 
 Importer les données fictives dans Supabase :
 
