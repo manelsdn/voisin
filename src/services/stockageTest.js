@@ -10,6 +10,27 @@ const base = () => {
 
 const sauver = (db) => localStorage.setItem(CLE, JSON.stringify(db));
 
+const JOURS = ["DIMANCHE", "LUNDI", "MARDI", "MERCREDI", "JEUDI", "VENDREDI", "SAMEDI"];
+
+const prochaineDateDu = (jour) => {
+    const d = new Date();
+    d.setHours(12, 0, 0, 0);
+    d.setDate(d.getDate() + (((JOURS.indexOf(jour) - d.getDay() + 7) % 7) || 7));
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+};
+
+export const chargerDonneesTest = async () => {
+    if (localStorage.getItem(CLE)) return;
+    const reponse = await fetch(`${process.env.PUBLIC_URL}/donnees-test.json`).catch(() => null);
+    if (!reponse || !reponse.ok) return;
+    const db = await reponse.json().catch(() => null);
+    if (!db || !db.users) return;
+    Object.values(db.demandes || {}).forEach((d) => {
+        if (["ENVOYEE", "ACCEPTEE"].includes(d.statut) && d.creneau && d.creneau.jour) d.dateSouhaitee = prochaineDateDu(d.creneau.jour);
+    });
+    sauver(db);
+};
+
 const signaler = (col) => window.dispatchEvent(new CustomEvent("vdo-change", { detail: col }));
 
 export const lire = async (col, id) => {

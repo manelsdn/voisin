@@ -125,7 +125,7 @@ npm start
 
 L'application s'ouvre sur `http://localhost:3000`.
 
-**Mode test** (sans base de données, avec les utilisateurs fictifs de `specs/donnees.json`) :
+**Mode test** (sans base de données : tout est enregistré dans le navigateur, et l'application démarre avec les utilisateurs fictifs de `specs/donnees.json`, par exemple `camille.moreau@exemple.fr` ou `lucas.martin@exemple.fr`) :
 
 ```bash
 # macOS / Linux

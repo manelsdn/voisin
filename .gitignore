@@ -1,6 +1,7 @@
 /node_modules
 /workers/node_modules
 /build
+/public/donnees-test.json
 /coverage
 /tests/test-results
 /test-results
