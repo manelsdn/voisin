@@ -1,7 +1,15 @@
 {
   "config": {
-    "configFile": "C:\\Users\\manel\\Downloads\\m2gdp-g2-sol-main\\m2gdp-g2-sol-main\\tests\\playwright.config.js",
-    "rootDir": "C:/Users/manel/Downloads/m2gdp-g2-sol-main/m2gdp-g2-sol-main/tests/e2e",
+    "argv": [
+      "/opt/node22/bin/node",
+      "/tmp/claude-0/-home-claude/229cd4dd-5a74-5254-92ae-41220e8d632f/scratchpad/v2/node_modules/.bin/playwright",
+      "test",
+      "-c",
+      "tests/playwright.config.js"
+    ],
+    "configFile": "/tmp/claude-0/-home-claude/229cd4dd-5a74-5254-92ae-41220e8d632f/scratchpad/v2/tests/playwright.config.js",
+    "rootDir": "/tmp/claude-0/-home-claude/229cd4dd-5a74-5254-92ae-41220e8d632f/scratchpad/v2/tests/e2e",
+    "failOnFlakyTests": false,
     "forbidOnly": false,
     "fullyParallel": false,
     "globalSetup": null,
@@ -14,6 +22,25 @@
       "actualWorkers": 1
     },
     "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/tmp/claude-0/-home-claude/229cd4dd-5a74-5254-92ae-41220e8d632f/scratchpad/v2/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/tmp/claude-0/-home-claude/229cd4dd-5a74-5254-92ae-41220e8d632f/scratchpad/v2/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
     "reporter": [
       [
         "list",
@@ -37,29 +64,11 @@
       "max": 5,
       "threshold": 300000
     },
-    "quiet": false,
-    "projects": [
-      {
-        "outputDir": "C:/Users/manel/Downloads/m2gdp-g2-sol-main/m2gdp-g2-sol-main/test-results",
-        "repeatEach": 1,
-        "retries": 0,
-        "metadata": {
-          "actualWorkers": 1
-        },
-        "id": "",
-        "name": "",
-        "testDir": "C:/Users/manel/Downloads/m2gdp-g2-sol-main/m2gdp-g2-sol-main/tests/e2e",
-        "testIgnore": [],
-        "testMatch": [
-          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
-        ],
-        "timeout": 30000
-      }
-    ],
     "shard": null,
+    "tags": [],
     "updateSnapshots": "missing",
     "updateSourceMethod": "patch",
-    "version": "1.56.0",
+    "version": "1.63.0",
     "workers": 1,
     "webServer": {
       "command": "npx react-scripts start",
@@ -97,12 +106,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2484,
+                  "duration": 624,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:42:52.009Z",
+                  "startTime": "2026-11-29T20:47:48.591Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -131,12 +140,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 4064,
+                  "duration": 751,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:42:55.112Z",
+                  "startTime": "2026-11-29T20:47:49.308Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -165,12 +174,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1971,
+                  "duration": 866,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:42:59.211Z",
+                  "startTime": "2026-11-29T20:47:50.074Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -199,12 +208,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2092,
+                  "duration": 759,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:43:01.219Z",
+                  "startTime": "2026-11-29T20:47:50.952Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -214,7 +223,7 @@
           ],
           "id": "c100c6b7a0dbcc3bdb61-e561368250d1d63be621",
           "file": "acces.spec.js",
-          "line": 34,
+          "line": 35,
           "column": 1
         },
         {
@@ -233,12 +242,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2070,
+                  "duration": 1194,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:43:03.350Z",
+                  "startTime": "2026-11-29T20:47:51.720Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -248,7 +257,7 @@
           ],
           "id": "c100c6b7a0dbcc3bdb61-c13dc35d32194e03af01",
           "file": "acces.spec.js",
-          "line": 44,
+          "line": 45,
           "column": 1
         },
         {
@@ -267,12 +276,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3165,
+                  "duration": 1609,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:43:05.462Z",
+                  "startTime": "2026-11-29T20:47:52.925Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -282,7 +291,7 @@
           ],
           "id": "c100c6b7a0dbcc3bdb61-4eb1ca6ba934a4ad746a",
           "file": "acces.spec.js",
-          "line": 58,
+          "line": 60,
           "column": 1
         },
         {
@@ -301,12 +310,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1506,
+                  "duration": 660,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:43:08.682Z",
+                  "startTime": "2026-11-29T20:47:54.553Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -316,7 +325,7 @@
           ],
           "id": "c100c6b7a0dbcc3bdb61-a378a3507ae25b792d3d",
           "file": "acces.spec.js",
-          "line": 75,
+          "line": 81,
           "column": 1
         },
         {
@@ -335,12 +344,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2147,
+                  "duration": 1105,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:43:10.232Z",
+                  "startTime": "2026-11-29T20:47:55.222Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -350,7 +359,7 @@
           ],
           "id": "c100c6b7a0dbcc3bdb61-4aff9108ac1a709a3846",
           "file": "acces.spec.js",
-          "line": 82,
+          "line": 88,
           "column": 1
         },
         {
@@ -369,12 +378,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2337,
+                  "duration": 908,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:43:12.405Z",
+                  "startTime": "2026-11-29T20:47:56.337Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -384,7 +393,7 @@
           ],
           "id": "c100c6b7a0dbcc3bdb61-f30d7db6b912ed3e92fd",
           "file": "acces.spec.js",
-          "line": 91,
+          "line": 97,
           "column": 1
         },
         {
@@ -403,12 +412,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2166,
+                  "duration": 915,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:43:14.770Z",
+                  "startTime": "2026-11-29T20:47:57.255Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -418,7 +427,7 @@
           ],
           "id": "c100c6b7a0dbcc3bdb61-54bf5e608d513cb8b271",
           "file": "acces.spec.js",
-          "line": 99,
+          "line": 105,
           "column": 1
         }
       ]
@@ -445,12 +454,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2086,
+                  "duration": 962,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:43:16.979Z",
+                  "startTime": "2026-11-29T20:47:58.189Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -479,12 +488,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2330,
+                  "duration": 1028,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:43:19.097Z",
+                  "startTime": "2026-11-29T20:47:59.162Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -513,12 +522,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3664,
+                  "duration": 2142,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:43:21.457Z",
+                  "startTime": "2026-11-29T20:48:00.204Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -528,19 +537,19 @@
           ],
           "id": "d0b9d7802b10936f17ae-225c207fdb51d5201ad8",
           "file": "annonce.spec.js",
-          "line": 24,
+          "line": 25,
           "column": 1
         }
       ]
     },
     {
-      "title": "demande.spec.js",
-      "file": "demande.spec.js",
+      "title": "besoins.spec.js",
+      "file": "besoins.spec.js",
       "column": 0,
       "line": 0,
       "specs": [
         {
-          "title": "US17 · Demande : impossible d'envoyer sans précisions",
+          "title": "US43 · Bouton central : un demandeur voit les jeunes en cartes, un jeune voit les besoins",
           "ok": true,
           "tags": [],
           "tests": [
@@ -555,12 +564,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2302,
+                  "duration": 1844,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:43:25.166Z",
+                  "startTime": "2026-11-29T20:48:02.360Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -568,7 +577,703 @@
               "status": "expected"
             }
           ],
-          "id": "fdf6f2d5dbc1b2c7e5fd-f4d635a5b104442d4bf8",
+          "id": "7020ae134453ddf638e8-0a5930d09d5e82a4e4a2",
+          "file": "besoins.spec.js",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "US44 · Assistant : personne n'est libre, on prévient les jeunes sans écrire d'annonce, le besoin leur est visible",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2048,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:04.214Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7020ae134453ddf638e8-d882f418ffe9f9d8c86c",
+          "file": "besoins.spec.js",
+          "line": 18,
+          "column": 1
+        },
+        {
+          "title": "Assistant : « mes courses samedi matin » montre les jeunes libres, la demande est préremplie",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1232,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:06.272Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7020ae134453ddf638e8-b6b31cb5737878f228e4",
+          "file": "besoins.spec.js",
+          "line": 35,
+          "column": 1
+        },
+        {
+          "title": "US45 · Proposer son aide : le demandeur voit la proposition et peut envoyer une demande",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1685,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:07.516Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7020ae134453ddf638e8-152c7467b862e189d56e",
+          "file": "besoins.spec.js",
+          "line": 52,
+          "column": 1
+        },
+        {
+          "title": "US44 · Publier une annonce de besoin : obligatoire de choisir un service et décrire, puis visible des jeunes",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1951,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:09.213Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7020ae134453ddf638e8-ec6c332dad0f916e2e33",
+          "file": "besoins.spec.js",
+          "line": 69,
+          "column": 1
+        },
+        {
+          "title": "US46 · Dictée vocale dans l'annonce : le senior parle, l'annonce s'écrit et le service et le créneau se remplissent",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1594,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:11.171Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7020ae134453ddf638e8-92d28a490cfd68621b99",
+          "file": "besoins.spec.js",
+          "line": 87,
+          "column": 1
+        },
+        {
+          "title": "Annonce sans dictée : la saisie au clavier remplit quand même le service",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1074,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:12.773Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7020ae134453ddf638e8-46315d4f44e3b0f0e246",
+          "file": "besoins.spec.js",
+          "line": 118,
+          "column": 1
+        },
+        {
+          "title": "Photos : les profils sans photo ont un avatar illustré, pas une initiale",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1110,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:13.855Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7020ae134453ddf638e8-1b616b29e49298775106",
+          "file": "besoins.spec.js",
+          "line": 128,
+          "column": 1
+        },
+        {
+          "title": "US46 · Dictée vocale : le senior parle, l'assistant comprend le service, le jour et l'heure",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1323,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:14.976Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7020ae134453ddf638e8-f92d0e34e2efb66da8af",
+          "file": "besoins.spec.js",
+          "line": 136,
+          "column": 1
+        },
+        {
+          "title": "Dictée absente si le navigateur ne la gère pas, la saisie au clavier suffit à l'assistant",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1312,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:16.310Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7020ae134453ddf638e8-263482359624bff0600e",
+          "file": "besoins.spec.js",
+          "line": 159,
+          "column": 1
+        },
+        {
+          "title": "Accueil : première impression avec services et jeunes à la une",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1953,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:17.629Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7020ae134453ddf638e8-317e9a58780bfd3bd532",
+          "file": "besoins.spec.js",
+          "line": 171,
+          "column": 1
+        },
+        {
+          "title": "Accueil d'un nouveau compte : la grande action est visible",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1247,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:19.589Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7020ae134453ddf638e8-32e0ba35b3cb38f145af",
+          "file": "besoins.spec.js",
+          "line": 185,
+          "column": 1
+        },
+        {
+          "title": "US46 · Dictée pour le jeune aussi : il dicte son annonce, ses services et son créneau sont reconnus",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1200,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:20.846Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7020ae134453ddf638e8-6626af23531b6fb110e4",
+          "file": "besoins.spec.js",
+          "line": 197,
+          "column": 1
+        },
+        {
+          "title": "Besoin sur plusieurs dates : le senior ajoute deux créneaux, le jeune le retrouve sur chacune des dates",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2417,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:22.057Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7020ae134453ddf638e8-a9bbd279aabfbd7de66c",
+          "file": "besoins.spec.js",
+          "line": 223,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "cible.spec.js",
+      "file": "cible.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "US29 · Charte : l'acceptation est obligatoire à l'inscription",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1048,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:29.133Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6e5954fd65df9621f2fd-dc733529a40932614b79",
+          "file": "cible.spec.js",
+          "line": 9,
+          "column": 1
+        },
+        {
+          "title": "US33 US34 US35 US36 · Service terminé, historique, avis puis redemander",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2463,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:30.307Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6e5954fd65df9621f2fd-04a09c92fa4cfd5220df",
+          "file": "cible.spec.js",
+          "line": 21,
+          "column": 1
+        },
+        {
+          "title": "US37 · J'aime : gardé après déconnexion, un deuxième clic le retire",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2081,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:32.783Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6e5954fd65df9621f2fd-412ef509accb285dd4d1",
+          "file": "cible.spec.js",
+          "line": 51,
+          "column": 1
+        },
+        {
+          "title": "US38 · Photo dans une demande : visible par le jeune",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1693,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:34.871Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6e5954fd65df9621f2fd-26a3fe8a4deaf0b5a45c",
+          "file": "cible.spec.js",
+          "line": 67,
+          "column": 1
+        },
+        {
+          "title": "US39 · Message vocal : envoyé puis écoutable par l'autre personne",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3679,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:36.574Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6e5954fd65df9621f2fd-3e5e6067fdddf897aa41",
+          "file": "cible.spec.js",
+          "line": 82,
+          "column": 1
+        },
+        {
+          "title": "US40 · Annonce assistée : texte proposé de 180 caractères maximum, modifiable ou refusé",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1159,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:40.270Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6e5954fd65df9621f2fd-16fb6b1cebf9d6802f43",
+          "file": "cible.spec.js",
+          "line": 100,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "demande.spec.js",
+      "file": "demande.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "US17 · Demande : les précisions sont facultatives, une idée se touche pour remplir le champ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1948,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:24.491Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fdf6f2d5dbc1b2c7e5fd-627c423bd9097f1db057",
           "file": "demande.spec.js",
           "line": 15,
           "column": 1
@@ -589,12 +1294,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2503,
+                  "duration": 1172,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:43:27.495Z",
+                  "startTime": "2026-11-29T20:48:26.450Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -604,7 +1309,7 @@
           ],
           "id": "fdf6f2d5dbc1b2c7e5fd-1b8e6a29a11f657c8303",
           "file": "demande.spec.js",
-          "line": 20,
+          "line": 31,
           "column": 1
         },
         {
@@ -623,12 +1328,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3644,
+                  "duration": 2516,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:43:30.020Z",
+                  "startTime": "2026-11-29T20:48:27.630Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -638,7 +1343,7 @@
           ],
           "id": "fdf6f2d5dbc1b2c7e5fd-a30925189c43d8896877",
           "file": "demande.spec.js",
-          "line": 29,
+          "line": 40,
           "column": 1
         },
         {
@@ -657,12 +1362,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2425,
+                  "duration": 1438,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:43:33.687Z",
+                  "startTime": "2026-11-29T20:48:30.165Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -672,7 +1377,7 @@
           ],
           "id": "fdf6f2d5dbc1b2c7e5fd-0143762df19aa03dfd2e",
           "file": "demande.spec.js",
-          "line": 46,
+          "line": 57,
           "column": 1
         },
         {
@@ -691,12 +1396,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2172,
+                  "duration": 963,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:43:36.139Z",
+                  "startTime": "2026-11-29T20:48:31.615Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -706,11 +1411,11 @@
           ],
           "id": "fdf6f2d5dbc1b2c7e5fd-d94d8032c32ef60d70a8",
           "file": "demande.spec.js",
-          "line": 57,
+          "line": 68,
           "column": 1
         },
         {
-          "title": "US14 · Accueil jeune : les demandes reçues en attente sont affichées",
+          "title": "US14 · Accueil jeune : les demandes reçues en attente sont affichées en haut et peuvent être masquées",
           "ok": true,
           "tags": [],
           "tests": [
@@ -725,12 +1430,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 1642,
+                  "duration": 1017,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:43:38.334Z",
+                  "startTime": "2026-11-29T20:48:32.584Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -738,9 +1443,9 @@
               "status": "expected"
             }
           ],
-          "id": "fdf6f2d5dbc1b2c7e5fd-12539d054708739c6a4a",
+          "id": "fdf6f2d5dbc1b2c7e5fd-ef324f549cbc3c564dd6",
           "file": "demande.spec.js",
-          "line": 65,
+          "line": 76,
           "column": 1
         },
         {
@@ -759,12 +1464,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2277,
+                  "duration": 1221,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:43:39.999Z",
+                  "startTime": "2026-11-29T20:48:33.613Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -774,7 +1479,219 @@
           ],
           "id": "fdf6f2d5dbc1b2c7e5fd-4425bd84228d3400f759",
           "file": "demande.spec.js",
-          "line": 71,
+          "line": 84,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "messagerie.spec.js",
+      "file": "messagerie.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "US47 · Messagerie entre utilisateurs : un jeune écrit à un autre jeune, badge non lu, réponse et « Lu »",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2668,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:34.850Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "acf4e00d217c0f2a8fdc-8b0f59b448fd6adc0a53",
+          "file": "messagerie.spec.js",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "US47 · Temps réel : un message reçu s'affiche sans recharger la page",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 902,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:37.529Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "acf4e00d217c0f2a8fdc-27120157c4866a1a5ff4",
+          "file": "messagerie.spec.js",
+          "line": 38,
+          "column": 1
+        },
+        {
+          "title": "Messagerie : pas de liste des personnes âgées, seulement les jeunes et ses contacts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 972,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:38.440Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "acf4e00d217c0f2a8fdc-c3eff6238daa05ffd9aa",
+          "file": "messagerie.spec.js",
+          "line": 51,
+          "column": 1
+        },
+        {
+          "title": "US48 · Notification : un nouveau message affiche une alerte cliquable sur n'importe quel écran",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1318,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:39.425Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "acf4e00d217c0f2a8fdc-359890e241954d64e702",
+          "file": "messagerie.spec.js",
+          "line": 61,
+          "column": 1
+        },
+        {
+          "title": "US50 · Joindre une image ou un fichier dans un message",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1120,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:40.754Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "acf4e00d217c0f2a8fdc-798e786f6d09dbead298",
+          "file": "messagerie.spec.js",
+          "line": 81,
+          "column": 1
+        },
+        {
+          "title": "Le proche peut modifier le prénom et l'adresse de la personne accompagnée",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1090,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:41.887Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "acf4e00d217c0f2a8fdc-2b154a5b780a6d247cb9",
+          "file": "messagerie.spec.js",
+          "line": 94,
           "column": 1
         }
       ]
@@ -801,12 +1718,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2608,
+                  "duration": 982,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:43:42.316Z",
+                  "startTime": "2026-11-29T20:48:42.990Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -835,12 +1752,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2854,
+                  "duration": 1115,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:43:44.960Z",
+                  "startTime": "2026-11-29T20:48:43.985Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -869,12 +1786,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2334,
+                  "duration": 1076,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:43:47.848Z",
+                  "startTime": "2026-11-29T20:48:45.108Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -903,12 +1820,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 3032,
+                  "duration": 1339,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:43:50.212Z",
+                  "startTime": "2026-11-29T20:48:46.193Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -918,7 +1835,7 @@
           ],
           "id": "d9d3c7a269d2b526a456-251a03605dc3a93ff861",
           "file": "recherche.spec.js",
-          "line": 47,
+          "line": 48,
           "column": 1
         },
         {
@@ -937,12 +1854,12 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 2124,
+                  "duration": 1014,
                   "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-09-29T19:43:53.272Z",
+                  "startTime": "2026-11-29T20:48:47.540Z",
                   "annotations": [],
                   "attachments": []
                 }
@@ -952,7 +1869,1051 @@
           ],
           "id": "d9d3c7a269d2b526a456-3efdfba1663e5ebd67f9",
           "file": "recherche.spec.js",
-          "line": 56,
+          "line": 57,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "role.spec.js",
+      "file": "role.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "US42 · Changer de rôle : bloqué si un service est en cours",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1246,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:48.567Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8500096839767e0f81fe-5d1cedaa0a3d91ba3f17",
+          "file": "role.spec.js",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "US42 · Changer de rôle : un jeune devient personne âgée et son annonce est retirée",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1591,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:49.825Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8500096839767e0f81fe-f55a5ea416cc5121b835",
+          "file": "role.spec.js",
+          "line": 15,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "v2.spec.js",
+      "file": "v2.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "V2 · Carte : la recherche s'affiche aussi sur une carte",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1304,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:51.427Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fe8e25e0817ed2c6ece7-eb3fcc2e95254763cd70",
+          "file": "v2.spec.js",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "V2 · Fil des voisins : les besoins proches s'affichent et se filtrent par service",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1099,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:52.742Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fe8e25e0817ed2c6ece7-24a97d5979f3a55d9f00",
+          "file": "v2.spec.js",
+          "line": 17,
+          "column": 1
+        },
+        {
+          "title": "V2 · Messagerie : un message envoyé est visible des deux côtés",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1803,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:53.854Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fe8e25e0817ed2c6ece7-d1d142b8084ed404c46f",
+          "file": "v2.spec.js",
+          "line": 28,
+          "column": 1
+        },
+        {
+          "title": "V2 · Charte d'entraide : accessible depuis le profil",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 933,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:55.678Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fe8e25e0817ed2c6ece7-28b247c310eac934c5c6",
+          "file": "v2.spec.js",
+          "line": 45,
+          "column": 1
+        },
+        {
+          "title": "US49 · J'aime : le compteur du profil augmente, le jeune voit qui aime son annonce",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1653,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:56.620Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fe8e25e0817ed2c6ece7-15c79504ce08bcf9c0a8",
+          "file": "v2.spec.js",
+          "line": 53,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "v3.spec.js",
+      "file": "v3.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Profil du proche accompagnateur : ses nom, adresse et ceux de la personne accompagnée",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1261,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:58.295Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91c80ce04a7933ac805d-1af9ca73fe7e7260913a",
+          "file": "v3.spec.js",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "Numéro sur le profil : visible pendant un service accepté, masqué sinon",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 994,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:48:59.568Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91c80ce04a7933ac805d-5a54fc391265fb59d5b7",
+          "file": "v3.spec.js",
+          "line": 23,
+          "column": 1
+        },
+        {
+          "title": "Notifications : le jeune est prévenu d'une demande, le demandeur de l'acceptation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2252,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:00.570Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91c80ce04a7933ac805d-e5b9fc3e4d940f14b9e2",
+          "file": "v3.spec.js",
+          "line": 32,
+          "column": 1
+        },
+        {
+          "title": "Notifications : une alerte apparaît quand une demande arrive",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1313,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:02.830Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91c80ce04a7933ac805d-7e5e570e77a9ea90ce0d",
+          "file": "v3.spec.js",
+          "line": 52,
+          "column": 1
+        },
+        {
+          "title": "Mes services : étapes claires et demande à traiter mise en avant",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1001,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:04.154Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91c80ce04a7933ac805d-170ff9f6afa47857239a",
+          "file": "v3.spec.js",
+          "line": 68,
+          "column": 1
+        },
+        {
+          "title": "Messagerie : vocal à gauche, émojis et fichier dans le champ",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1001,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:05.165Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91c80ce04a7933ac805d-e3065e41a0b8c84e0ee3",
+          "file": "v3.spec.js",
+          "line": 78,
+          "column": 1
+        },
+        {
+          "title": "Session : on reste connecté après avoir rechargé la page",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1093,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:06.177Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91c80ce04a7933ac805d-304ce2cc668ee2c80e0b",
+          "file": "v3.spec.js",
+          "line": 91,
+          "column": 1
+        },
+        {
+          "title": "Compte : suppression avec confirmation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1362,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:07.278Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91c80ce04a7933ac805d-7c8bbc78cd2c5a704da8",
+          "file": "v3.spec.js",
+          "line": 99,
+          "column": 1
+        },
+        {
+          "title": "Annonce : le jeune peut retirer son annonce puis la republier",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2717,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:08.658Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91c80ce04a7933ac805d-c75db33279d25937115d",
+          "file": "v3.spec.js",
+          "line": 113,
+          "column": 1
+        },
+        {
+          "title": "Fil des voisins : le jeune voit les personnes qui ont besoin d'aide et peut proposer son aide",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1141,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:11.385Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91c80ce04a7933ac805d-8b3cc7bb799f277dd757",
+          "file": "v3.spec.js",
+          "line": 130,
+          "column": 1
+        },
+        {
+          "title": "Chat : on ouvre le profil de la personne en touchant son nom",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1550,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:12.534Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91c80ce04a7933ac805d-32a2f2a4076348bdc3fb",
+          "file": "v3.spec.js",
+          "line": 140,
+          "column": 1
+        },
+        {
+          "title": "Distance : 2 km au maximum",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1053,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:14.095Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91c80ce04a7933ac805d-b715c3d6c7b1a473e073",
+          "file": "v3.spec.js",
+          "line": 154,
+          "column": 1
+        },
+        {
+          "title": "Accueil jeune : le message « voisins aiment votre annonce » peut être masqué",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1216,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:15.156Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91c80ce04a7933ac805d-eaba67b92bb8ced545a3",
+          "file": "v3.spec.js",
+          "line": 161,
+          "column": 1
+        },
+        {
+          "title": "Rappel : la veille du rendez-vous, un bandeau le rappelle au demandeur et au jeune",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1638,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:16.381Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91c80ce04a7933ac805d-7eec7dbe5bca618858ba",
+          "file": "v3.spec.js",
+          "line": 171,
+          "column": 1
+        },
+        {
+          "title": "Recherche sans assistant : personne ne correspond, on peut quand même prévenir les jeunes",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1087,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:18.029Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91c80ce04a7933ac805d-9a09860a4cbf119b837e",
+          "file": "v3.spec.js",
+          "line": 195,
+          "column": 1
+        },
+        {
+          "title": "Carte : recherche précise avec la barre au-dessus de la carte",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1051,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:19.126Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91c80ce04a7933ac805d-24e4430b8afb42924d64",
+          "file": "v3.spec.js",
+          "line": 207,
+          "column": 1
+        },
+        {
+          "title": "Catégories : nouvelles catégories, sous-catégorie et vraie date dans la demande",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1563,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:20.185Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91c80ce04a7933ac805d-94dfa6c5521bcb56ed90",
+          "file": "v3.spec.js",
+          "line": 218,
+          "column": 1
+        },
+        {
+          "title": "Annonce jeune : on ajoute plusieurs dates, le formulaire se vide après chaque ajout",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1294,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:21.755Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91c80ce04a7933ac805d-e21d2b633a1507f0d9de",
+          "file": "v3.spec.js",
+          "line": 242,
+          "column": 1
+        },
+        {
+          "title": "Filtres : distance en km et jour pour tout le monde",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1054,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:23.056Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91c80ce04a7933ac805d-bc6e71c8fe932c6f3c77",
+          "file": "v3.spec.js",
+          "line": 265,
+          "column": 1
+        },
+        {
+          "title": "Besoin : le texte s'écrit tout seul à partir de ce qui est rempli, pour un proche",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1326,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:24.124Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91c80ce04a7933ac805d-e5cbe2472ecafd5c3bb3",
+          "file": "v3.spec.js",
+          "line": 275,
+          "column": 1
+        },
+        {
+          "title": "Besoin : pour soi-même, le texte parle à la première personne",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 985,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:25.457Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91c80ce04a7933ac805d-30f841157f0f65e2911c",
+          "file": "v3.spec.js",
+          "line": 299,
+          "column": 1
+        },
+        {
+          "title": "Demandes : les annonces d'aide ont leur propre onglet",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1036,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:26.452Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91c80ce04a7933ac805d-68bc979d167e16a29aa0",
+          "file": "v3.spec.js",
+          "line": 306,
+          "column": 1
+        },
+        {
+          "title": "Demandes : une demande sans réponse dont la date est passée devient « Expirée »",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1132,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-29T20:49:27.507Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "91c80ce04a7933ac805d-6a1e8e49aee4c52388cd",
+          "file": "v3.spec.js",
+          "line": 314,
           "column": 1
         }
       ]
@@ -960,9 +2921,9 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-09-29T19:42:31.633Z",
-    "duration": 84307.794,
-    "expected": 25,
+    "startTime": "2026-11-29T20:47:46.255Z",
+    "duration": 115325.20899999999,
+    "expected": 81,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0
