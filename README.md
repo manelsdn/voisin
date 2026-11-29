@@ -99,9 +99,18 @@ Un petit **worker Cloudflare** ([`workers/`](workers/)) peut servir d'intermédi
 ## Gestion de projet
 
 - **User stories** : [`specs/user-stories.md`](specs/user-stories.md), suivies dans les **issues GitHub**
-- **Maquettes** : réalisées directement en HTML dans [`design/`](design/), pour les tester tout de suite sur un vrai téléphone
+- **Maquettes** : réalisées directement en HTML dans [`design/`](design/), voir [Pourquoi des maquettes en HTML](#pourquoi-des-maquettes-en-html)
 - **Conception** : diagramme UML ([`specs/uml.png`](specs/uml.png)) et description de l'API ([`specs/openapi.yaml`](specs/openapi.yaml))
 - **Site vitrine** : [voisin-dor-site.vercel.app](https://voisin-dor-site.vercel.app), code dans [`landing/`](landing/)
+
+### Pourquoi des maquettes en HTML
+
+Figma reste l'outil de maquette le plus courant, et nous l'utilisons sur la plupart de nos autres projets. Il peut d'ailleurs être relié à des assistants de code comme Claude ou Codex. Pour Voisin d'Or, nous avons choisi de faire les maquettes directement en HTML, une pratique de plus en plus répandue avec les outils d'IA :
+
+- **Les développeurs reprennent le code** : la maquette est déjà une page web. Les couleurs, les espacements et les composants passent dans l'application sans être redessinés.
+- **On teste sur un vrai téléphone** : il suffit d'ouvrir la page pour voir la taille réelle des textes et des boutons, et vérifier que tout reste lisible et facile à toucher.
+- **La même charte partout** : les couleurs (jaune `#FFC145`, aubergine `#2A2140`) et la police Nunito des maquettes sont reprises telles quelles dans l'application, donc elles ne s'écartent pas l'une de l'autre au fil du projet.
+- **On itère plus vite** : un retour du PO ou un test utilisateur se corrige en quelques lignes, puis se voit tout de suite.
 
 ## Organisation du dépôt
 
